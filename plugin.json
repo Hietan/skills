@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "hietan-workflows",
-  "version": "0.1.0",
-  "description": "Shared Git commit and ghq repository management workflows.",
+  "version": "0.2.0",
+  "description": "Shared Git, ghq and Japanese TeX PDF preview workflows.",
   "author": {
     "name": "Hietan"
   },
@@ -12,14 +12,16 @@
     "git",
     "ghq",
     "workflow",
-    "skills"
+    "skills",
+    "latex",
+    "pdf"
   ],
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Hietan Workflows",
-        "shortDescription": "Consistent Git commits and repository placement",
-        "longDescription": "Apply shared commit message, AI attribution, and ghq repository acquisition rules.",
+        "shortDescription": "Git, ghq and Japanese TeX PDF previews",
+        "longDescription": "Manage commits and repository placement, and create Japanese TeX PDF previews for Codex.",
         "developerName": "Hietan",
         "category": "Productivity"
       }

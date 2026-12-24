@@ -6,6 +6,7 @@ GitHubを原本として管理する、共有ワークフローPluginです。Pl
 
 - [git-commit-workflow](skills/git-commit-workflow/SKILL.md): コミットの書式、AI共同著者、コミットするタイミング。
 - [repository-management](skills/repository-management/SKILL.md): ghqによる取得と `~/Documents/ghq/GitHub/`・`Overleaf/` への配置。
+- [japanese-tex-codex-preview](skills/japanese-tex-codex-preview/SKILL.md) は日本語TeXのPDFをCodexで表示するためのプレビュー生成とlatexmk連携に対応します．
 
 各Skillの原本は `skills/<skill-name>/SKILL.md` の一か所です。従来のリポジトリ直下から移動しました。
 
@@ -18,7 +19,7 @@ codex plugin marketplace add Hietan/skills --ref main
 codex plugin add hietan-workflows@hietan-skills
 ```
 
-インストール後は新しいセッションで利用します。CLIのGit取得はPlugin配布機構のキャッシュであり、作業用リポジトリのクローンとは別です。
+各端末でインストール後，新しいセッションで `$hietan-workflows:japanese-tex-codex-preview` を指定できます．PDF生成にはPython 3，qpdf，PopplerのAdobe-Japan1-UCS2が必要です．CLIのGit取得はPlugin配布機構のキャッシュであり、作業用リポジトリのクローンとは別です。
 
 更新時は次を実行し、Plugin一覧とインストール状態を確認してください。必要ならPluginを再インストールし、新しいセッションを開始します。
 
